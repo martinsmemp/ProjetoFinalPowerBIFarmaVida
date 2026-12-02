@@ -1,1 +1,1 @@
-[![Tela](powerbiLogo.png)] 
+![Tela](powerbiLogo.png)
